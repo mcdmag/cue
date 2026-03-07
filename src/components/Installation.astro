@@ -1,5 +1,5 @@
 ---
-const installCmd = 'curl -fsSL https://github.com/mcdmag/ralph-claude-plugin/releases/latest/download/install.sh | bash';
+const installCmd = 'curl -fsSL https://github.com/mcdmag/cue/releases/latest/download/install.sh | bash';
 ---
 
 <section id="install" class="bg-gray-950 py-24">
@@ -28,7 +28,7 @@ const installCmd = 'curl -fsSL https://github.com/mcdmag/ralph-claude-plugin/rel
 
     <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center text-sm">
       <a
-        href="https://github.com/mcdmag/ralph-claude-plugin#readme"
+        href="https://github.com/mcdmag/cue#readme"
         target="_blank"
         rel="noopener noreferrer"
         class="text-indigo-400 hover:text-indigo-300 transition-colors"
@@ -45,7 +45,7 @@ const installCmd = 'curl -fsSL https://github.com/mcdmag/ralph-claude-plugin/rel
   const checkIcon = document.querySelector('#check-icon') as SVGElement | null;
 
   btn?.addEventListener('click', () => {
-    navigator.clipboard.writeText('curl -fsSL https://github.com/mcdmag/ralph-claude-plugin/releases/latest/download/install.sh | bash');
+    navigator.clipboard.writeText('curl -fsSL https://github.com/mcdmag/cue/releases/latest/download/install.sh | bash');
     copyIcon?.classList.add('hidden');
     checkIcon?.classList.remove('hidden');
     setTimeout(() => {

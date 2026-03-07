@@ -1,0 +1,51 @@
+---
+const steps = [
+  {
+    number: 1,
+    title: 'One command does it all',
+    description: 'Generate a PRD, review it 3 times, and execute — all enforced via a ralph loop. Review can\'t be skipped. Survives compaction.',
+    code: '/prd-create auth-flow --review 3x --start',
+  },
+  {
+    number: 2,
+    title: 'Or review + execute',
+    description: 'Already have a PRD? Review it and auto-start execution. Or run interactively for guided prompts. Human setup steps are separated so AI tasks are never blocked.',
+    code: '/prd-review auth-flow 3x --start',
+  },
+  {
+    number: 3,
+    title: 'Walk away — or start another',
+    description: 'Cue works through every task autonomously. Each one gets its own git commit. Run multiple Claude sessions in the same workspace to build features in parallel.',
+    code: '/cue-start',
+  },
+  {
+    number: 4,
+    title: 'Review the result',
+    description: 'Every task committed. Every checkbox checked. Review the diff and ship.',
+    code: 'git log --oneline',
+  },
+];
+---
+
+<section class="bg-gray-50 py-24">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-3xl font-semibold text-gray-900 text-center mb-4">How It Works</h2>
+    <p class="text-gray-500 text-center mb-12 max-w-xl mx-auto">One command: generate → review → execute → ship. Or step by step — your choice.</p>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      {steps.map((step) => (
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <span class="w-8 h-8 rounded-full bg-indigo-500 text-white text-sm font-bold flex items-center justify-center shrink-0">
+              {step.number}
+            </span>
+            <h3 class="text-lg font-semibold text-gray-900">{step.title}</h3>
+          </div>
+          <p class="text-gray-600 text-sm">{step.description}</p>
+          <div class="bg-gray-900 rounded-lg px-4 py-3 font-mono text-sm text-green-400">
+            <span class="text-gray-500 select-none">$ </span>{step.code}
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

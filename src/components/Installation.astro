@@ -1,0 +1,56 @@
+---
+const installCmd = 'curl -fsSL https://github.com/mcdmag/ralph-claude-plugin/releases/latest/download/install.sh | bash';
+---
+
+<section id="install" class="bg-gray-950 py-24">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="text-3xl font-semibold text-gray-50 mb-4">Get Started in 30 seconds</h2>
+    <p class="text-gray-400 mb-8 text-sm">Requires <span class="text-gray-300 font-medium">Claude Code CLI</span></p>
+
+    <div class="flex items-center justify-between bg-gray-900 border border-gray-800 rounded-xl px-5 py-4 max-w-2xl mx-auto font-mono text-sm text-green-400 gap-4">
+      <span class="truncate text-left">
+        <span class="text-gray-500 select-none">$ </span>{installCmd}
+      </span>
+      <button
+        id="copy-btn"
+        aria-label="Copy install command"
+        class="shrink-0 text-gray-400 hover:text-white transition-colors"
+      >
+        <svg id="copy-icon" xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" />
+        </svg>
+        <svg id="check-icon" xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 hidden text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center text-sm">
+      <a
+        href="https://github.com/mcdmag/ralph-claude-plugin#readme"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="text-indigo-400 hover:text-indigo-300 transition-colors"
+      >
+        Full installation guide →
+      </a>
+    </div>
+  </div>
+</section>
+
+<script>
+  const btn = document.querySelector('#copy-btn') as HTMLButtonElement | null;
+  const copyIcon = document.querySelector('#copy-icon') as SVGElement | null;
+  const checkIcon = document.querySelector('#check-icon') as SVGElement | null;
+
+  btn?.addEventListener('click', () => {
+    navigator.clipboard.writeText('curl -fsSL https://github.com/mcdmag/ralph-claude-plugin/releases/latest/download/install.sh | bash');
+    copyIcon?.classList.add('hidden');
+    checkIcon?.classList.remove('hidden');
+    setTimeout(() => {
+      copyIcon?.classList.remove('hidden');
+      checkIcon?.classList.add('hidden');
+    }, 2000);
+  });
+</script>

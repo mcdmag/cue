@@ -1,0 +1,31 @@
+---
+import pkg from '../../../package.json' assert { type: 'json' };
+const year = new Date().getFullYear();
+---
+
+<footer class="bg-gray-950 border-t border-gray-800 py-10">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-400">
+    <div class="flex items-center gap-2">
+      <span class="text-gray-300 font-medium">Cue</span>
+      <span class="text-gray-600">v{pkg.version}</span>
+    </div>
+
+    <nav class="flex items-center gap-6">
+      <a href="#pricing" class="hover:text-gray-200 transition-colors">Pricing</a>
+      <a
+        href="https://github.com/mcdmag/ralph-claude-plugin"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="hover:text-gray-200 transition-colors"
+      >GitHub</a>
+      <a
+        href="https://github.com/mcdmag/ralph-claude-plugin#readme"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="hover:text-gray-200 transition-colors"
+      >Docs</a>
+    </nav>
+
+    <span>&copy; {year} Cue contributors</span>
+  </div>
+</footer>

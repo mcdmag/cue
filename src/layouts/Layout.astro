@@ -1,0 +1,30 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = 'Cue — Semantic Search, Persistent Memory & Autonomous Tasks for Claude Code',
+  description = 'Cue is a Claude Code plugin that adds semantic codebase search, persistent memory across sessions, and an autonomous task loop. Install in 30 seconds. 7-day free trial, $29 one-time, 30-day money-back guarantee.',
+} = Astro.props;
+---
+
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#030712" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='28' font-size='28'>🔁</text></svg>" />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

@@ -1,0 +1,85 @@
+---
+const topFeatures = [
+  'Semantic codebase search — Claude finds code by meaning, not just keywords',
+  'Persistent memory — decisions, patterns & preferences carry across sessions',
+  'Autonomous task loop — walk away, come back to committed code',
+];
+const moreFeatures = [
+  'AI-assisted PRD generation from a one-line description',
+  '12-lens PRD review with isolated multi-pass',
+  'Three loop modes (PRD, Ralph, Review)',
+  'Auto-commit with descriptive messages',
+  'Crash recovery, stall detection & circuit breaker',
+  'Multi-feature backlog management',
+  'Runs 100% locally — your code never leaves your machine',
+  'All future updates included',
+];
+---
+
+<section id="pricing" class="bg-gray-50 py-24">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="text-3xl font-semibold text-gray-900 mb-4">Simple pricing</h2>
+    <p class="text-gray-500 mb-12">Pay once. Use forever. No subscriptions, no seat limits, no upsells.</p>
+
+    <div class="bg-white border border-gray-200 rounded-2xl shadow-lg p-8 sm:p-10">
+      <div class="flex items-baseline justify-center gap-2 mb-2">
+        <span class="text-5xl font-bold text-gray-900">$29</span>
+        <span class="text-gray-500 text-lg">one-time</span>
+      </div>
+      <p class="text-gray-500 mb-2">7-day free trial — no signup, no credit card</p>
+      <div class="flex items-center justify-center gap-2 mb-8">
+        <svg class="w-4 h-4 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+        </svg>
+        <span class="text-green-700 font-medium text-sm">30-day money-back guarantee — no questions asked</span>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-3 justify-center mb-8">
+        <a
+          href="#install"
+          class="inline-block bg-indigo-500 hover:bg-indigo-600 text-white font-semibold px-10 py-3 rounded-lg transition-colors text-lg"
+        >
+          Start free trial
+        </a>
+        <!-- HUMAN-02: Replace STRIPE_PAYMENT_LINK_PLACEHOLDER with Stripe Payment Link URL -->
+        <a
+          href="STRIPE_PAYMENT_LINK_PLACEHOLDER"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-block border-2 border-indigo-500 text-indigo-600 hover:bg-indigo-50 font-semibold px-10 py-3 rounded-lg transition-colors text-lg"
+        >
+          Buy &mdash; $29
+        </a>
+      </div>
+
+      <p class="text-left text-xs font-semibold text-indigo-600 uppercase tracking-wide mb-3 max-w-sm mx-auto">Most popular</p>
+      <ul class="text-left space-y-3 max-w-sm mx-auto">
+        {topFeatures.map((f) => (
+          <li class="flex items-start gap-3 text-sm text-gray-900 font-medium">
+            <svg class="w-5 h-5 text-indigo-500 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+            {f}
+          </li>
+        ))}
+      </ul>
+
+      <div class="border-t border-gray-100 my-4 max-w-sm mx-auto"></div>
+
+      <ul class="text-left space-y-3 max-w-sm mx-auto">
+        {moreFeatures.map((f) => (
+          <li class="flex items-start gap-3 text-sm text-gray-600">
+            <svg class="w-5 h-5 text-gray-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+            {f}
+          </li>
+        ))}
+      </ul>
+
+      <p class="mt-8 text-sm text-gray-600 font-medium">If Cue saves you 2 hours on one feature, it's paid for itself.</p>
+      <p class="mt-3 text-xs text-gray-400">Most users say search and memory alone justify the price — even without the task loop.</p>
+      <p class="mt-2 text-xs text-gray-400">Not happy? Full refund within 30 days — no questions asked. Your license simply expires; nothing to uninstall.</p>
+    </div>
+  </div>
+</section>

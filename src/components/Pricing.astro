@@ -1,4 +1,5 @@
 ---
+const paymentLink = import.meta.env.PUBLIC_STRIPE_PAYMENT_LINK || '#';
 const topFeatures = [
   'Semantic codebase search — Claude finds code by meaning, not just keywords',
   'Persistent memory — decisions, patterns & preferences carry across sessions',
@@ -41,9 +42,8 @@ const moreFeatures = [
         >
           Start free trial
         </a>
-        <!-- HUMAN-02: Replace STRIPE_PAYMENT_LINK_PLACEHOLDER with Stripe Payment Link URL -->
         <a
-          href="STRIPE_PAYMENT_LINK_PLACEHOLDER"
+          href={paymentLink}
           target="_blank"
           rel="noopener noreferrer"
           class="inline-block border-2 border-indigo-500 text-indigo-600 hover:bg-indigo-50 font-semibold px-10 py-3 rounded-lg transition-colors text-lg"

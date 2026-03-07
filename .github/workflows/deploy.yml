@@ -30,6 +30,8 @@ jobs:
 
       - name: Build Astro site
         run: npx astro build
+        env:
+          PUBLIC_STRIPE_PAYMENT_LINK: ${{ secrets.PUBLIC_STRIPE_PAYMENT_LINK }}
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

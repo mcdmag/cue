@@ -1,5 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
+
+const basePath = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
 ---
 
 <Layout title="Payment Successful — Cue" description="Your Cue license key is on its way.">
@@ -32,10 +34,10 @@ import Layout from '../layouts/Layout.astro';
       </div>
 
       <div class="flex flex-col sm:flex-row gap-4 justify-center">
-        <a href="/" class="text-indigo-600 hover:text-indigo-700 transition-colors text-sm">
+        <a href={basePath} class="text-indigo-600 hover:text-indigo-700 transition-colors text-sm">
           &larr; Back to homepage
         </a>
-        <a href="/#install" class="text-indigo-600 hover:text-indigo-700 transition-colors text-sm">
+        <a href={`${basePath}#install`} class="text-indigo-600 hover:text-indigo-700 transition-colors text-sm">
           Installation guide &rarr;
         </a>
       </div>

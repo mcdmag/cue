@@ -87,23 +87,23 @@ const features = [
 ];
 ---
 
-<section class="bg-gray-950 py-24">
+<section class="bg-white py-24">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-    <h2 class="text-3xl font-semibold text-gray-50 text-center mb-4">
+    <h2 class="text-3xl font-semibold text-gray-900 text-center mb-4">
       Everything you need to ship faster
     </h2>
-    <p class="text-gray-400 text-center mb-4 max-w-xl mx-auto">Native Claude Code plugin — not a wrapper. 40+ tools via MCP, installed in 30 seconds.</p>
+    <p class="text-gray-600 text-center mb-4 max-w-xl mx-auto">Native Claude Code plugin — not a wrapper. 40+ tools via MCP, installed in 30 seconds.</p>
     <p class="text-gray-500 text-center mb-12 max-w-xl mx-auto text-sm">Most users start with search and memory — they make Claude Code dramatically better even if you never touch the task loop.</p>
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
       {features.map((f) => (
-        <div class:list={["bg-gray-900 border rounded-xl p-6 flex gap-4", f.popular ? "border-indigo-500/40 ring-1 ring-indigo-500/20" : "border-gray-800"]}>
-          <div class="text-indigo-400 shrink-0 mt-0.5" set:html={f.icon} />
+        <div class:list={["bg-white border rounded-xl p-6 flex gap-4 shadow-sm", f.popular ? "border-indigo-500 ring-1 ring-indigo-500/30" : "border-gray-200"]}>
+          <div class="text-indigo-600 shrink-0 mt-0.5" set:html={f.icon} />
           <div>
             <div class="flex items-center gap-2">
-              <h3 class="text-lg font-semibold text-gray-50">{f.title}</h3>
-              {f.popular && <span class="text-xs font-medium text-indigo-400 bg-indigo-500/10 px-2 py-0.5 rounded-full">Most used</span>}
+              <h3 class="text-lg font-semibold text-gray-900">{f.title}</h3>
+              {f.popular && <span class="text-xs font-medium text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded-full">Most used</span>}
             </div>
-            <p class="mt-1 text-gray-400 text-sm">{f.description}</p>
+            <p class="mt-1 text-gray-600 text-sm">{f.description}</p>
           </div>
         </div>
       ))}
